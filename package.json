@@ -77,7 +77,7 @@
     "eslint": "^9.28.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "jose": "^6.2.19",
+    "jose": "^6.3.0",
     "rimraf": "^6.1.4",
     "rollup": "^4.69.2",
     "ts-jest": "^29.4.15",
