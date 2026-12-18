@@ -78,7 +78,7 @@
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "jose": "^6.3.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "rollup": "^4.71.0",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.1",
