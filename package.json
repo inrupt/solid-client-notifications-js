@@ -79,7 +79,7 @@
     "jest-environment-jsdom": "^30.5.2",
     "jose": "^6.3.1",
     "rimraf": "^6.1.5",
-    "rollup": "^4.71.0",
+    "rollup": "^5.2.0",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.1",
     "typedoc": "^0.28.0",
